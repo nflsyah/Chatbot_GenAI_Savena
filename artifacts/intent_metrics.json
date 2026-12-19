@@ -1,0 +1,119 @@
+{
+    "seed": 42,
+    "sklearn_version": "1.7.2",
+    "dataset_path": "/home/syahputranaufal/GEN-AI_SAVENA_ASAH/data/raw/dataset_intent_pelanggan.csv",
+    "dataset_rows": 291,
+    "class_distribution": {
+        "keluhan_medis_darurat": 50,
+        "tanya_tarif_layanan": 50,
+        "produk_retail": 50,
+        "di_luar_konteks": 50,
+        "info_klinik_jadwal": 46,
+        "info_layanan": 45
+    },
+    "labels": [
+        "di_luar_konteks",
+        "info_klinik_jadwal",
+        "info_layanan",
+        "keluhan_medis_darurat",
+        "produk_retail",
+        "tanya_tarif_layanan"
+    ],
+    "train_size": 232,
+    "test_size": 59,
+    "selected_model": "hybrid_word_char_svm",
+    "test_metrics": {
+        "accuracy": 0.9322033898305084,
+        "balanced_accuracy": 0.9314814814814816,
+        "macro_precision": 0.936026936026936,
+        "macro_recall": 0.9314814814814816,
+        "macro_f1": 0.9321915900863269,
+        "weighted_f1": 0.932925534174419,
+        "mcc": 0.9192548772969213
+    },
+    "challenge_rows_valid": 106,
+    "challenge_macro_f1": 0.6888674210705569,
+    "cv_comparison": [
+        {
+            "model": "hybrid_word_char_svm",
+            "cv_macro_f1_mean": 0.8849590006942949,
+            "cv_macro_f1_std": 0.025283056761131083
+        },
+        {
+            "model": "hybrid_word_char_logreg",
+            "cv_macro_f1_mean": 0.880318896789485,
+            "cv_macro_f1_std": 0.0226785980093346
+        },
+        {
+            "model": "baseline_word_svm",
+            "cv_macro_f1_mean": 0.8601633986928103,
+            "cv_macro_f1_std": 0.04438436842125541
+        },
+        {
+            "model": "baseline_word_logreg",
+            "cv_macro_f1_mean": 0.8403972601186224,
+            "cv_macro_f1_std": 0.05567274509165425
+        }
+    ],
+    "threshold_evaluation": [
+        {
+            "threshold": 0.3,
+            "coverage": 1.0,
+            "accepted_accuracy": 0.8936170212765957,
+            "rejected_count": 0
+        },
+        {
+            "threshold": 0.4,
+            "coverage": 0.9787234042553191,
+            "accepted_accuracy": 0.8913043478260869,
+            "rejected_count": 1
+        },
+        {
+            "threshold": 0.5,
+            "coverage": 0.9574468085106383,
+            "accepted_accuracy": 0.8888888888888888,
+            "rejected_count": 2
+        },
+        {
+            "threshold": 0.55,
+            "coverage": 0.9574468085106383,
+            "accepted_accuracy": 0.8888888888888888,
+            "rejected_count": 2
+        },
+        {
+            "threshold": 0.6,
+            "coverage": 0.9574468085106383,
+            "accepted_accuracy": 0.8888888888888888,
+            "rejected_count": 2
+        },
+        {
+            "threshold": 0.65,
+            "coverage": 0.9148936170212766,
+            "accepted_accuracy": 0.9069767441860465,
+            "rejected_count": 4
+        },
+        {
+            "threshold": 0.7,
+            "coverage": 0.8723404255319149,
+            "accepted_accuracy": 0.926829268292683,
+            "rejected_count": 6
+        },
+        {
+            "threshold": 0.75,
+            "coverage": 0.8297872340425532,
+            "accepted_accuracy": 0.9230769230769231,
+            "rejected_count": 8
+        },
+        {
+            "threshold": 0.8,
+            "coverage": 0.7659574468085106,
+            "accepted_accuracy": 0.9444444444444444,
+            "rejected_count": 11
+        }
+    ],
+    "notes": [
+        "Challenge set tidak digunakan untuk pemilihan model.",
+        "Final artifact dilatih ulang menggunakan seluruh data berlabel setelah evaluasi.",
+        "Threshold hasil validation perlu dikonfirmasi sebelum diterapkan pada routing backend."
+    ]
+}

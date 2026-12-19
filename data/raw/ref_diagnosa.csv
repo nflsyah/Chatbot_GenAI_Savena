@@ -1,0 +1,42 @@
+id_diagnosa,nama_baku,kategori,sinonim
+DX-SCABIES,Scabies,Parasitik/Kulit,kudis;tungau;kerak
+DX-DERMATOFIT,Dermatofitosis (Jamur),Parasitik/Kulit,jamur;ringworm;kurap
+DX-DERMATITIS,Dermatitis Alergi,Parasitik/Kulit,alergi kulit;gatal;ruam
+DX-PINJAL,Flea Infestation,Parasitik/Kulit,pinjal;kutu
+DX-CAPLAK,Tick Infestation,Parasitik/Kulit,caplak
+DX-DEMODEKS,Demodikosis,Parasitik/Kulit,demodex;kudis hitam
+DX-OTITIS,Otitis Eksterna,Parasitik/Kulit,telinga kotor;infeksi telinga
+DX-MYIASIS,Myiasis,Parasitik/Kulit,belatung;luka belatung
+DX-PIREKSIA,Pireksia,Metabolik/Umum,demam;panas
+DX-DEHIDRASI,Dehidrasi,Metabolik/Umum,kurang cairan;lemas
+DX-ANOREKSIA,Anoreksia,Metabolik/Umum,tidak mau makan;nafsu makan turun
+DX-OBESITAS,Obesitas,Metabolik/Umum,gemuk;berat berlebih
+DX-HIPOGLIKEMIA,Hipoglikemia,Metabolik/Umum,gula darah rendah
+DX-ANEMIA,Anemia,Metabolik/Umum,pucat;kurang darah
+DX-GASTROENT,Gastroenteritis,Pencernaan,muntah berak;radang lambung usus
+DX-DIARE,Diare,Pencernaan,mencret;berak cair
+DX-EMESIS,Emesis,Pencernaan,muntah;vomit
+DX-KONSTIPASI,Konstipasi,Pencernaan,sembelit
+DX-HELMINTH,Helminthiasis,Pencernaan,cacingan;cacing
+DX-HAIRBALL,Hairball,Pencernaan,bulu tertelan
+DX-URTI,URTI (Flu Kucing),Respirasi,flu;pilek;bersin
+DX-BRONKITIS,Bronkitis,Respirasi,batuk;batuk kronis
+DX-KENNEL,Kennel Cough,Respirasi,batuk kennel
+DX-PNEUMONIA,Pneumonia,Respirasi,radang paru;sesak
+DX-PANLEUKO,Panleukopenia,Infeksi/Viral,fpv;virus kucing;muntah berdarah
+DX-PARVO,Parvovirus,Infeksi/Viral,parvo;muntah berdarah
+DX-DISTEMPER,Distemper,Infeksi/Viral,cdv;sakau
+DX-CALICI,Calicivirus,Infeksi/Viral,sariawan;ulkus mulut
+DX-FIP,FIP,Infeksi/Viral,perut membesar;feline infectious peritonitis
+DX-FLUTD,FLUTD,Urogenital,sulit kencing;kristal urin
+DX-CYSTITIS,Cystitis,Urogenital,radang kandung kemih;kencing berdarah
+DX-CKD,Gagal Ginjal Kronis,Urogenital,ckd;ginjal
+DX-PYOMETRA,Pyometra,Urogenital,rahim bernanah
+DX-KONJUNG,Konjungtivitis,Mata,mata merah;belekan
+DX-ULKUSKORNEA,Ulkus Kornea,Mata,luka kornea
+DX-LUKAGIGIT,Luka Gigitan,Trauma/Bedah,luka;berkelahi
+DX-ABSES,Abses,Trauma/Bedah,bengkak bernanah
+DX-FRAKTUR,Fraktur,Trauma/Bedah,patah tulang
+DX-GINGIVITIS,Gingivitis,Gigi,radang gusi;bau mulut
+DX-VAKSIN,Vaksinasi Rutin,Preventif,vaksin;vaksinasi
+DX-CEKRUTIN,Pemeriksaan Rutin (Sehat),Preventif,check up;cek sehat

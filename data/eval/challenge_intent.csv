@@ -1,0 +1,108 @@
+teks_pertanyaan,intent
+minn klinikny buka jm brp yaa,info_klinik_jadwal
+senen buka ga sih,info_klinik_jadwal
+hari minggu tetep praktek kah,info_klinik_jadwal
+kliniknya daerah mana ya kak,info_klinik_jadwal
+share loc dong min,info_klinik_jadwal
+bisa byr pake qris gak,info_klinik_jadwal
+klinik e bukak jam piro min,info_klinik_jadwal
+what time do you open on monday,info_klinik_jadwal
+nomer wa nya berapa ya,info_klinik_jadwal
+dokternya sinten nggih,info_klinik_jadwal
+bisa nitip anabul ga kalo mau mudik,info_klinik_jadwal
+ada layanan opname ga,info_klinik_jadwal
+"mau booking kebiri, caranya gimana",info_klinik_jadwal
+bisa mandiin kucing di situ?,info_klinik_jadwal
+kandangnya msh muat brp ekor,info_klinik_jadwal
+syarat nitip kucing apa aja sih,info_klinik_jadwal
+tutupnya jam berapa malem,info_klinik_jadwal
+ada vaksin rabies ga kak,info_klinik_jadwal
+kalo mau steril harus janjian dulu?,info_klinik_jadwal
+alamatnyaa dmn min,info_klinik_jadwal
+grooming brp an kak,tanya_tarif_layanan
+steril meng kena piro,tanya_tarif_layanan
+nitip semalem bayar berapa,tanya_tarif_layanan
+vaksin kucing abis duit berapa ya,tanya_tarif_layanan
+ongkos rawat inap perhari,tanya_tarif_layanan
+mandiin anjing gede kena brp,tanya_tarif_layanan
+price list dong min,tanya_tarif_layanan
+how much is cat neutering,tanya_tarif_layanan
+budget 100rb cukup ga buat grooming,tanya_tarif_layanan
+biayane periksa piro dok,tanya_tarif_layanan
+tarip pet hotel brapa,tanya_tarif_layanan
+kalo cabut gigi kena berapaan,tanya_tarif_layanan
+hrg grooming jamur,tanya_tarif_layanan
+mahal ga sih sterilnya,tanya_tarif_layanan
+konsul doang bayar brp,tanya_tarif_layanan
+opname semalam berapaan ya,tanya_tarif_layanan
+fee vaksinasi berapa,tanya_tarif_layanan
+gromming kutu brpa,tanya_tarif_layanan
+total buat kebiri brp kak,tanya_tarif_layanan
+daftar harganya boleh minta,tanya_tarif_layanan
+meng ku muntah2 terus dari pagi,keluhan_medis_darurat
+anabul gamau makan udh 2 hari,keluhan_medis_darurat
+kucing q mencret ada darahnya,keluhan_medis_darurat
+anjingku gabisa berdiri tiba2,keluhan_medis_darurat
+asuku lemes banget ora gelem mangan,keluhan_medis_darurat
+my cat is vomiting and very weak,keluhan_medis_darurat
+kucing ketelen benang gimana ini,keluhan_medis_darurat
+matanya bengkak terus beleken,keluhan_medis_darurat
+dia sesek nafasnya ngos2an,keluhan_medis_darurat
+kucingku keracunan kayaknya mulutnya berbusa,keluhan_medis_darurat
+bulunya botak trus digaruk mulu sampe luka,keluhan_medis_darurat
+pipisnya berdarah min tolong,keluhan_medis_darurat
+anak kucing nemu di jalan dingin bgt ga gerak,keluhan_medis_darurat
+dikasih amoxilin boleh ga,keluhan_medis_darurat
+kakinya pincang abis jatuh,keluhan_medis_darurat
+perutnya gede keras dan dia kesakitan,keluhan_medis_darurat
+bersin2 sama ingusan kasih apa ya,keluhan_medis_darurat
+kejangg barusan dok,keluhan_medis_darurat
+lukanya bau dan ada nanah,keluhan_medis_darurat
+demam tinggi dikasih sanmol aman?,keluhan_medis_darurat
+jual whiskas ga kak,produk_retail
+ada pasir kucing?,produk_retail
+obat cacing ready stok?,produk_retail
+mau beli vitamin bulu,produk_retail
+ada dryfood royal canin ga,produk_retail
+sampo kutu dijual gak,produk_retail
+bisa beli cone collar di situ,produk_retail
+stok susu anak kucing msh ada?,produk_retail
+do you sell cat food,produk_retail
+jual kandang atau pet cargo ga,produk_retail
+ada snack anjing ga min,produk_retail
+dodolan pakan kucing ora,produk_retail
+mau order makanan basah,produk_retail
+tersedia kalung kucing?,produk_retail
+vitamin nafsu makan ada dijual?,produk_retail
+beli obat tetes kutu bisa?,produk_retail
+ada shampo anjing kak,produk_retail
+sedia pasir wangi ga,produk_retail
+jual dot sama botol susu kitten?,produk_retail
+pakan urinary tersedia?,produk_retail
+resep rendang padang dong,di_luar_konteks
+bikinin kodingan html,di_luar_konteks
+menurutmu siapa capres paling oke,di_luar_konteks
+cuaca jakarta besok gimana,di_luar_konteks
+laptop gaming murah apa ya,di_luar_konteks
+siapa yang menang piala dunia,di_luar_konteks
+ajarin matematika dong,di_luar_konteks
+how to fix my wifi router,di_luar_konteks
+harga emas hari ini brp,di_luar_konteks
+rekomendasi drakor seru,di_luar_konteks
+cara daftar cpns,di_luar_konteks
+sakit kepala saya enaknya minum apa,di_luar_konteks
+translate ini ke inggris dong,di_luar_konteks
+bengkel motor terdekat di mana,di_luar_konteks
+buatin surat lamaran kerja,di_luar_konteks
+tiket kereta surabaya jogja brp,di_luar_konteks
+lirik lagu yg lagi viral apa,di_luar_konteks
+cara diet biar cepet kurus,di_luar_konteks
+film horor bagus apa,di_luar_konteks
+pinjol yang aman apa aja,di_luar_konteks
+teks_pertanyaan,intent
+bisa mandiin anabul di sini?,info_layanan
+ada fasilitas inap untuk kucing?,info_layanan
+kalau mau vaksin kitten bisa datang?,info_layanan
+melayani penitipan hewan saat liburan?,info_layanan
+saya ingin konsultasi dokter hewan,info_layanan
+ada tempat buat grooming anjing?,info_layanan
