@@ -229,36 +229,11 @@ Body:   { "message": "Jam buka hari Senin?", "session_id": "uuid-opsional" }
 }
 ```
 
-| `status`                                              | Arti                            | Tindakan FE/BE                                         |
-| ----------------------------------------------------- | ------------------------------- | ------------------------------------------------------ |
-| `success`                                             | dijawab LLM dari knowledge base | tampilkan `answer`                                     |
-| `medical`                                             | keluhan medis / minta obat      | tampilkan `answer` (berisi arahan WhatsApp dokter)     |
-| `pricing`                                             | tanya harga                     | tampilkan `answer` ("mulai dari Rp 35.000" + WhatsApp) |
-| `out_of_scope`                                        | di luar topik klinik            | tampilkan `answer`                                     |
-| `prompt_injection`                                    | upaya mengubah aturan bot       | tampilkan `answer`                                     |
-| `knowledge_not_found`                                 | tidak ada info resmi            | tampilkan `answer`                                     |
-| `llm_error`                                           | semua LLM gagal                 | tampilkan `answer`; boleh coba lagi nanti              |
-| `empty` / `too_long`                                  | input tidak valid               | tampilkan `answer`                                     |
-| `output_price_violation` / `output_medical_violation` | jawaban LLM dibuang validator   | tampilkan `answer`                                     |
-
-Kode HTTP lain: `401` (`X-API-Key` salah/tidak ada), `422` (body tidak valid), `500` (error tak terduga). Contoh dari Express:
-
-```js
-const { data } = await axios.post(
-  `${process.env.GENAI_URL}/api/v1/chat`,
-  { message: req.body.message, session_id: req.body.sessionId },
-  { headers: { "X-API-Key": process.env.GENAI_API_KEY }, timeout: 65000 },
-);
-res.json({ reply: data.answer, status: data.status });
-```
-
-Timeout axios sebaiknya **lebih besar** dari `LLM_TIMEOUT_SECONDS` karena model lokal bisa lambat pada permintaan pertama. Endpoint lain: `GET /health` (tanpa key; `degraded` = belum ada LLM siap) dan `GET /api/v1/history/{session_id}?limit=50` (hanya aktif bila `SERVICE_API_KEY` diisi). Riwayat disimpan di `data/chat_history.db`; bila riwayat harus berada di database aplikasi (SQL), Express bisa menyimpan sendiri `message`, `answer`, `status`, `intent`, `provider` dari response
-
 ---
 
 ## 7. Data dan sumber
 
-Seluruh data bersifat **sintetis/dummy tanpa identitas pelanggan asli** (sesuai Project Plan bagian D). Tidak ada API data publik yang dipakai.
+Seluruh data bersifat **sintetis/dummy tanpa identitas pelanggan asli** 
 
 ### 7.1 Isi tiap file dan pembagiannya
 
@@ -285,8 +260,6 @@ Seluruh data bersifat **sintetis/dummy tanpa identitas pelanggan asli** (sesuai 
 ---
 
 ## 8. Testing
-
-Struktur pengujian sudah ada di folder `tests/` dan `scripts/`; semuanya berjalan tanpa internet kecuali yang disebut.
 
 | Pengujian                     | Cara menjalankan                                                                   | Apa yang diuji                                                                                                                                                                                                                                                                                                                        |
 | ----------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
