@@ -323,3 +323,6 @@ Catatan: sebagian aturan dibuat setelah melihat kasus uji ini, jadi angka terseb
 
 - scikit-learn — https://github.com/scikit-learn/scikit-learn
 - Pendekatan guardrail berlapis (rujukan konsep, tidak dipakai langsung): NeMo Guardrails https://github.com/NVIDIA/NeMo-Guardrails · Guardrails AI https://github.com/guardrails-ai/guardrails
+
+**Repository Utama Tim (terintegrasi dengan FS)**:
+- [savena-petcare](https://github.com/Novian74/savena-petcare)
